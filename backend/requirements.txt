@@ -1,0 +1,5 @@
+flask
+flask_cors
+openai
+pymupdf4llm
+instructor
